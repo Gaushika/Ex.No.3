@@ -1,3 +1,4 @@
+```
 EX. NO. 3 – SCENARIO-BASED REPORT DEVELOPMENT USING DIVERSE PROMPTING TECHNIQUES
 Register Number:212225040091
 
@@ -102,4 +103,10 @@ Straightforward Prompting was useful for generating direct explanations, while T
 Therefore, choosing the right prompting technique according to the required task can improve the quality, clarity, and usability of AI-generated responses.
 
 RESULT
+
+Thus the Prompts were exected succcessfully.
+
+
+
+```
 Thus, the four prompting techniques—Straightforward Prompting, Tabular Format Prompting, Preceding Question Prompting, and Missing Word Prompting—were successfully created and evaluated using the AI-Based Smart Hospital Patient Support System. The experiment demonstrated that
